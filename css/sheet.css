@@ -1,0 +1,14 @@
+/* Notifikasi pesanan baru di panel owner. */
+#dn-new-order {
+  position: fixed; right: 16px; bottom: 16px; z-index: 60;
+  max-width: 360px; background: #fff; color: #2b1d14;
+  border: 1px solid #E5D3B8; border-left: 5px solid #B4532A; border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(43, 29, 20, .18);
+  padding: 14px 16px; font: 500 15px/1.45 system-ui, sans-serif;
+}
+#dn-new-order[hidden] { display: none; }
+#dn-new-order .dn-new-text { margin-bottom: 10px; }
+#dn-new-order .dn-new-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+@media (max-width: 480px) {
+  #dn-new-order { left: 12px; right: 12px; max-width: none; }
+}

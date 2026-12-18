@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dapur Nyonya website</title>
+<meta name="claude:search" content="Online menu and ordering site for a fried chicken restaurant. Browse ayam geprek, katsu, wings and paketan, build a cart, check out for pickup or delivery, pay by transfer or cash, and track orders. Customers can order without signing in, or sign in with a phone number and password to see their own orders.">
+<meta name="description" content="Dapur Nyonya: ayam panggang saus jamur, sambal, dan hidangan rumahan. Lihat menu, pesan, dan kirim pesanan lewat WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,650;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/admin.css">
+<link rel="stylesheet" href="css/account.css">
+<link rel="stylesheet" href="css/sheet.css">
+</head>
+<body data-view="beranda">
+<a class="skip" href="#app">Lewati ke konten</a>
+
+<div class="promo-bar" id="promo-bar" hidden><span></span></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#beranda" data-go="beranda" aria-label="Dapur Nyonya, beranda">
+      <span class="brand-mark" data-brand-mark aria-hidden="true">DN</span><span data-brand>Dapur Nyonya</span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Utama">
+      <a href="#beranda" data-nav="beranda" data-go="beranda">Beranda</a>
+      <a href="#menu" data-nav="menu" data-go="menu">Menu</a>
+      <a href="#paket" data-nav="paket" data-go="paket">Paket</a>
+      <a href="#katering" data-nav="katering" data-go="katering">Katering</a>
+      <a href="#tentang" data-nav="tentang" data-go="tentang">Tentang</a>
+      <a href="#kontak" data-nav="kontak" data-go="kontak">Kontak</a>
+      <a href="#lacak" data-nav="lacak" data-go="lacak">Lacak pesanan</a>
+      <a href="#akun" data-nav="akun" data-go="akun" data-auth-link>Masuk</a>
+    </nav>
+    <div class="header-actions">
+      <span class="status-pill status-open" data-store-status>Memuat</span>
+      <button class="icon-btn cart-btn" type="button" data-cart-open aria-label="Buka keranjang">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <span class="cart-count" data-cart-count hidden>0</span>
+      </button>
+      <button class="icon-btn burger" type="button" data-burger aria-expanded="false" aria-controls="main-nav" aria-label="Menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="app" tabindex="-1">
+  <div class="wrap section"><div class="skeleton" style="min-height:320px"></div></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3 data-brand>Dapur Nyonya</h3>
+        <p style="margin:0 0 8px">Hangat Rasa Rumah, Mewah di Setiap Suapan.</p>
+        <p style="margin:0;font-size:.9rem">Jam buka: <span data-hours-line>Setiap hari, 10:00–15:00 WITA</span></p>
+      </div>
+      <div>
+        <h3>Menu</h3>
+        <ul>
+          <li><a href="#menu" data-go="menu">Semua menu</a></li>
+          <li><a href="#paket" data-go="paket">Paket</a></li>
+          <li><a href="#katering" data-go="katering">Katering</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Bantuan</h3>
+        <ul>
+          <li><a href="#faq" data-go="faq">Pertanyaan umum</a></li>
+          <li><a href="#lacak" data-go="lacak">Lacak pesanan</a></li>
+          <li><a href="#tentang" data-go="tentang">Tentang kami</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Kontak</h3>
+        <ul>
+          <li><a href="https://wa.me/6281328727144" target="_blank" rel="noopener">WhatsApp 0813-2872-7144</a></li>
+          <li><a href="#kontak" data-go="kontak">Lokasi dan jam buka</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-brand>Dapur Nyonya</span>. Hak cipta dilindungi.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/6281328727144" target="_blank" rel="noopener" aria-label="Chat WhatsApp Dapur Nyonya">
+  <span class="dot" aria-hidden="true"></span><span class="txt">Chat WhatsApp</span>
+</a>
+
+<nav class="tabbar" aria-label="Navigasi cepat">
+  <button type="button" data-nav="beranda" data-go="beranda"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Beranda</span></button>
+  <button type="button" data-nav="menu" data-go="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Menu</span></button>
+  <button type="button" data-cart-open aria-label="Buka keranjang"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span>Keranjang</span><span class="cart-count" data-cart-count hidden>0</span></button>
+  <button type="button" data-nav="lacak" data-go="lacak"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Lacak</span></button>
+</nav>
+<div class="drawer-backdrop" id="drawer-backdrop"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="false" aria-label="Keranjang" aria-hidden="true">
+  <div class="drawer-head">
+    <h2 style="font-size:1.25rem;margin:0">Keranjang</h2>
+    <button class="icon-btn" type="button" data-cart-close aria-label="Tutup keranjang">&times;</button>
+  </div>
+  <div class="drawer-body" id="drawer-body"></div>
+  <div class="drawer-foot" id="drawer-foot"></div>
+</aside>
+
+<div class="modal" id="modal" hidden></div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/shop.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/admin2.js"></script>
+<script src="js/sheet.js"></script>
+<script src="js/app.js"></script>
+<script>
+/* Jika folder js tidak ikut terbuka (misalnya index.html dibuka langsung dari dalam zip), tampilkan petunjuk. */
+setTimeout(function () {
+  if (window.DN_CONFIG) return;
+  var main = document.getElementById("app");
+  if (!main) return;
+  main.innerHTML = '<div class="wrap section" role="alert" style="margin:24px auto;max-width:640px;padding:16px 20px;border:2px solid #b45309;background:#fff7ed;color:#7c2d12;font:16px/1.6 system-ui,sans-serif;border-radius:8px">' +
+    '<strong>Website belum bisa tampil.</strong><br>' +
+    'Folder <code>css</code>, <code>js</code>, dan <code>images</code> tidak ikut terbuka. ' +
+    'Klik kanan file zip, pilih <em>Extract All</em>, lalu buka <code>index.html</code> dari folder hasil ekstrak.' +
+    '</div>';
+}, 2500);
+</script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+/* Akun pembeli, jam buka per hari, dan blok tambahan di beberapa halaman. */
+.auth-wrap { max-width: 460px; margin: 0 auto; }
+.auth-card { display: grid; gap: 16px; }
+.auth-tabs { justify-self: start; }
+.auth-card .form { display: grid; gap: 14px; }
+.cta-band { display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; background: var(--ivory); border: 1px solid var(--beige); border-radius: 22px; padding: 26px 28px; box-shadow: var(--shadow); }
+.cta-band h2 { font-size: 1.35rem; margin: 4px 0 6px; }
+.cta-band p { margin: 0; color: var(--taupe); }
+.cta-band .kicker { margin-bottom: 4px; }
+.hours-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.hours-table td { padding: 7px 0; border-top: 1px solid var(--beige); }
+.hours-table tr:first-child td { border-top: 0; }
+.hours-table td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+.hours-row { display: grid; grid-template-columns: 96px 96px 1fr 1fr; gap: 12px; align-items: end; padding: 10px 0; border-top: 1px solid #F0E4D5; }
+.hours-row > strong { align-self: center; color: var(--deep); }
+.hours-row .inline-field label { font-size: .82rem; font-weight: 600; color: var(--deep); display: block; margin-bottom: 4px; }
+@media (max-width: 560px) {
+  .hours-row { grid-template-columns: 1fr 1fr; }
+  .hours-row > strong { grid-column: 1 / -1; }
+}
