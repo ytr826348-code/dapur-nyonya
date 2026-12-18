@@ -5,8 +5,8 @@
 window.DN_CONFIG = {
   brand: "Dapur Nyonya",
   tagline: "Hangat Rasa Rumah, Mewah di Setiap Suapan.",
-  waNumber: "6281328727144",          // official WhatsApp from the structure document
-  waDisplay: "0813-2872-7144",
+  waNumber: "6289698108863",          // nomor WhatsApp toko sekaligus nomor login owner
+  waDisplay: "0896-9810-8863",
   sheetUrl: "https://script.google.com/macros/s/AKfycbzENwti4plC8AviiNe4UrOT0BJZ6P5y14dRf72yCQVk84RnvOwTjyFeIv6KK2q6hPfICw/exec",                       // URL Web App Google Apps Script (lihat sheet/Code.gs). Kosong = pesanan tidak dikirim ke Sheet
   timezone: "Asia/Makassar",          // set to the business location's timezone
   /* Owner masuk dengan nomor WhatsApp toko (waNumber di atas) dan kata sandi owner.
